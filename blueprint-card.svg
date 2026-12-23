@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" aria-label="Blueprint card: a robot waving, with 1st of 1,600+ registrations at Atomic Hack India 2026, top 64 of 378 at FOSSEE OSHW 2026, and about 15 FPS edge AI on a Raspberry Pi 5 CPU.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-label="Blueprint card: a robot waving next to three achievements. Winner, Atomic Hack India 2026, IIT Bombay. Notable Contribution, FOSSEE Open Source Hardware Hackathon 2026, IIT Bombay. CS50x completed, Harvard University, 2025.">
 <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#15357a"/></pattern></defs>
 <style>
-text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#eaf0ff}.n{font-size:30px;font-weight:700}.l{font-size:15px;fill:#aec0ea}
+text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#eaf0ff}.n{font-size:27px;font-weight:700}.l{font-size:17px;fill:#c3d1f3}
 .k{fill:none;stroke:#eaf0ff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.t{stroke-width:1.2}.b{fill:#0e2a66}.d{fill:#eaf0ff}
 .fore{transform-origin:298px 172px;animation:w 5s ease-in-out infinite}
 .eyes{transform-origin:200px 128px;animation:b 4.3s infinite}.led{animation:l 2.4s steps(1) infinite}.p{animation:look 7s ease-in-out infinite}
@@ -10,8 +10,8 @@ text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#eaf0ff}.n{font-size
 @keyframes look{0%,40%,100%{transform:translate(0,0)}50%,85%{transform:translate(7px,0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="838" height="258" fill="#0e2a66"/><rect x="1" y="1" width="838" height="258" fill="url(#g)" stroke="#eaf0ff" stroke-width="1.5"/>
-<g transform="translate(-28 -22) scale(.8)">
+<rect x="1" y="1" width="838" height="288" fill="#0e2a66"/><rect x="1" y="1" width="838" height="288" fill="url(#g)" stroke="#eaf0ff" stroke-width="1.5"/>
+<g transform="translate(-28 -7) scale(.8)">
 <path class="k t" d="M60 330h280"/><rect class="k b" x="118" y="290" width="164" height="38" rx="19"/>
 <g class="k t"><circle cx="140" cy="309" r="10"/><circle cx="170" cy="309" r="10"/><circle cx="200" cy="309" r="10"/><circle cx="230" cy="309" r="10"/><circle cx="260" cy="309" r="10"/></g>
 <path class="k" d="M142 206l-30 40 4 36M106 282q10 10 20 0"/><circle class="d" cx="112" cy="246" r="4"/>
@@ -19,8 +19,8 @@ text{font-family:"Segoe UI",Helvetica,Arial,sans-serif;fill:#eaf0ff}.n{font-size
 <rect class="k b" x="140" y="188" width="120" height="102"/><rect class="k t" x="160" y="208" width="80" height="32"/><circle class="d" cx="176" cy="224" r="4"/><circle class="d" cx="194" cy="224" r="4"/><circle cx="212" cy="224" r="4" fill="#ff8b78"/><path class="k t" d="M160 258h80M160 270h52"/>
 <rect class="k b" x="190" y="170" width="20" height="18"/><path class="k" d="M200 92V64"/><circle class="led" cx="200" cy="58" r="6" fill="#ff8b78"/><rect class="k b" x="138" y="92" width="124" height="80"/>
 <g class="eyes"><circle class="k b" cx="174" cy="128" r="17"/><circle class="k b" cx="226" cy="128" r="17"/><g class="p"><circle class="d" cx="174" cy="128" r="7"/><circle class="d" cx="226" cy="128" r="7"/></g></g><path class="k" d="M184 152q16 12 32 0"/></g>
-<g stroke="#eaf0ff" fill="#0e2a66"><rect x="270" y="28" width="540" height="204" stroke-width="1.5"/><path d="M270 96h540M270 164h540" /></g>
-<text class="n" x="290" y="73">1st of 1,600+</text><text class="l" x="520" y="68">Atomic Hack India 2026, IIT Bombay</text>
-<text class="n" x="290" y="141">Top 64 of 378</text><text class="l" x="520" y="136">FOSSEE OSHW 2026, IIT Bombay</text>
-<text class="n" x="290" y="209">~15 FPS</text><text class="l" x="520" y="204">Edge AI on a Raspberry Pi 5 CPU</text>
+<g stroke="#eaf0ff" fill="#0e2a66"><rect x="264" y="25" width="552" height="240" stroke-width="1.5"/><path d="M264 105h552M264 185h552"/></g>
+<text class="n" x="284" y="62">Winner</text><text class="l" x="284" y="87">Atomic Hack India 2026, IIT Bombay</text>
+<text class="n" x="284" y="142">Notable Contribution</text><text class="l" x="284" y="167">FOSSEE Open Source Hardware Hackathon 2026, IIT Bombay</text>
+<text class="n" x="284" y="222">CS50x completed</text><text class="l" x="284" y="247">Harvard University, 2025</text>
 </svg>
