@@ -21,6 +21,10 @@
 
 ### Highlights
 
+<p align="center">
+  <img alt="Robot waving next to three results: 1st of 1,600+ at Atomic Hack India 2026, top 64 of 378 at FOSSEE OSHW 2026, and about 15 FPS edge AI on a Raspberry Pi 5 CPU" src="./blueprint-card.svg" width="840"/>
+</p>
+
 - **1st place, [Atomic Hack India 2026](https://timesofindia.indiatimes.com/education/news/iit-bombay-rosatom-announce-winners-of-atomic-hack-india-2026-team-nucleus-gets-moscow-visit-and-internship-opportunity/articleshow/136839944.cms)** (ROSATOM and IIT Bombay), out of 1,600+ registrations, with Team Nucleus.
 - **Notable Contribution, [FOSSEE Open Source Hardware Hackathon 2026](https://oshw26.fossee.in/results/)** (IIT Bombay), top 64 of 378 participants.
 - Completed Harvard's **[CS50x](https://certificates.cs50.io/b77fd802-2e8f-4858-9202-ddd25576dea1.pdf?size=letter)** in 2025.
@@ -73,12 +77,11 @@ More detail on each one is on [my portfolio](https://sannihith-madasu.github.io/
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=sannihith-madasu&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sannihith-madasu&theme=tokyo-night&hide_border=true"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sannihith-madasu/sannihith-madasu/output/snake-dark.svg"/>
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/sannihith-madasu/sannihith-madasu/output/snake-light.svg"/>
+  </picture>
 </p>
